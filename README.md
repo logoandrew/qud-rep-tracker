@@ -9,7 +9,7 @@ Roleplay checkpoint rewinds the history along with the game.
 
 ## Install
 
-- **Steam Workshop:** subscribe, then enable "Reputation Tracker" in the game's Mods menu.
+- **Steam Workshop:** [subscribe on the Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3849774606), then enable "Reputation Tracker" in the game's Mods menu.
 - **By hand:** copy the `QudRepTracker` folder (from `mod/` in this repo) into your Mods folder:
 
 | System  | Mods folder |
