@@ -1,0 +1,8 @@
+{
+  "ID": "QudRepTracker",
+  "Title": "Reputation Tracker",
+  "Description": "Logs every change to your faction reputation and charts it over time in a page you open in your browser (Documents/QudRepTracker/rep.html; ~/QudRepTracker on Mac and Linux). The history is saved with your game, so reloading a Roleplay checkpoint rewinds it too.",
+  "Version": "0.5.0",
+  "Author": "logoandrew",
+  "Tags": "UI,Script"
+}
