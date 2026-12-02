@@ -31,5 +31,8 @@ The history is saved inside your game save: each character has their own, and re
 
 Linux with a Flatpak browser (e.g. Firefox on Bazzite or Steam Deck): the sandbox can stop the page from loading its data. The page detects this and shows the one-time fix at the top.
 
+[h2]Source code[/h2]
+Source code and install-by-hand steps are on GitHub: [url=https://github.com/logoandrew/qud-rep-tracker]github.com/logoandrew/qud-rep-tracker[/url]
+
 [h2]Credits[/h2]
 Inspired by [url=https://github.com/virtualbeck/qud-hud]Qud HUD[/url] by virtualbeck.
